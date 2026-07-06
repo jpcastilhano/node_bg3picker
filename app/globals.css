@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root { --ink: #080b12; --navy: #102b5c; --blue: #2864e8; --ice: #c9d9ff; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080b12;
+  color: #f4f6fb;
+  font-family: var(--font-inter), Arial, sans-serif;
+  background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+button { font: inherit; }
+.font-display { font-family: var(--font-space), Arial, sans-serif; }
+.grain { position: fixed; inset: 0; opacity: .18; pointer-events: none; background: radial-gradient(circle at 15% 10%, #164692 0, transparent 26rem), radial-gradient(circle at 85% 75%, #102b5c 0, transparent 24rem); }
+.ticker { transform: rotate(-1deg); box-shadow: 0 8px 30px rgba(0,0,0,.25); }
+.character-card { background: rgba(13,18,30,.94); box-shadow: 8px 8px 0 rgba(18,54,118,.45); }
+.character-card::before { content:""; position:absolute; inset:0; border:1px solid rgba(82,126,222,.45); pointer-events:none; }
+.character-card::after { content:""; position:absolute; left:-1px; top:-1px; width:42px; height:6px; background:#2864e8; }
+.card-number { font-family: var(--font-space), Arial, sans-serif; -webkit-text-stroke: 1px rgba(112,151,239,.55); color:transparent; }
+@media (prefers-reduced-motion: no-preference) { .character-card { animation:card-in .35s ease-out both; } @keyframes card-in { from { opacity:0; transform:translateY(8px) rotate(.5deg); } } }
